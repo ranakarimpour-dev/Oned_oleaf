@@ -7,6 +7,8 @@
 
 \section{Lower body Joints Work}
 
+Collinearity among predictors was assessed using variance inflation factors (VIFs) calculated from an ordinary least squares model with the same set of predictors; since VIFs are a property of the design matrix, the results apply equally to both OLS and GLS models.
+
 Levene’s test for homogeneity of variance (centered on the median) indicated a violation of the equal variance assumption, F(2, 49) = 3.51, p = .04. Given the presence of heteroskedasticity across groups, generalized least squares (GLS) modeling with group-specific variance structures was employed to account for this violation.
 
 Model comparisons indicated that a linear specification of the baseline covariate was sufficient; nonlinear spline terms did not improve the fit (AIC).

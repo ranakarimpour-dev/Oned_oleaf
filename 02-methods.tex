@@ -7,6 +7,10 @@ The entire data set for this investigation includes lower body kinematics of $30
 
 \section{Statistical Modeling and Assumption Diagnostics}
 
+\subsection{Collinearity}
+
+Collinearity among predictors was evaluated using generalized variance inflation factors (GVIFs). For predictors with more than one degree of freedom (e.g., categorical variables with multiple levels), adjusted values,$\text{GVIF}^{1/(2 \cdot \text{Df})}$, were reported, which place all predictors on a comparable scale. Values below 2 are generally considered indicative of low collinearity; therefore, no collinearity was detected among the model predictors.
+
 \subsection{Linearity}
 
 The linearity assumption was evaluated for both OLS and GLS models. Scatter plots of fitted values versus residuals were examined to assess whether residuals were randomly distributed around zero without systematic patterns. In addition, partial residual plots were inspected to confirm that the relationship between predictors (particularly baseline values) and the outcome was approximately linear.
