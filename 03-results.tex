@@ -1,6 +1,23 @@
 % \renewcommand{\thechapter}{1}
 %\chapter{Res}
 
+\renewcommand{\thechapter}{2}
+
+\chapter{Kinetic Stats}
+
+\section{Lower body Joints Work}
+
+Levene’s test for homogeneity of variance (centered on the median) indicated a violation of the equal variance assumption, F(2, 49) = 3.51, p = .04. Given the presence of heteroskedasticity across groups, generalized least squares (GLS) modeling with group-specific variance structures was employed to account for this violation.
+
+Model comparisons indicated that a linear specification of the baseline covariate was sufficient; nonlinear spline terms did not improve the fit (AIC).
+
+Adding a baseline × group interaction did not improve model fit, supporting the assumption of homogeneity of the slopes.
+
+The residual diagnostics did not show clear violations of the model assumptions. The residuals were approximately normally distributed (Shapiro-Wilk W = 0.96, p = 0.07), and the variance appeared reasonably homogeneous across the fitted values.
+
+We compared alternative GLS variance structures (homogeneous, exponential, and group-specific). The group-specific variance model (varIdent) fit significantly better than the exponential variance model (LRT χ²(1) = 11.29, p = 0.0008; ΔAIC = 9.3). Thus, we accounted for heteroskedasticity by allowing each surgery group to have its own residual variance.
+
+
 \begin{figure}
 \begin{center}
 \includegraphics[width=5in]{Ancova_Work_LB_norm_prepost.png}
@@ -13,3 +30,7 @@
 \end{figure}
 
 \subsection{Between Group Differences}
+
+
+\input{tables/Work_LB_norm_contrast_tbl.tex}
+\end{document}

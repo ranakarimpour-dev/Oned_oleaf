@@ -1,4 +1,77 @@
-\documentclass{article}
+
+\documentclass[12pt]{thesis}  %12pt is larger than 11pt
+%\documentclass{article}
+\usepackage{tikz}
+\usepackage{titlesec}
+   \titleformat{\chapter}
+      {\normalfont\large}{Chapter \thechapter:}{1em}{}
+\usepackage{times}
+\usepackage[usenglish]{babel}
+\usepackage{subcaption}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{lscape}
+\usepackage{indentfirst}
+\usepackage{latexsym}
+\usepackage{multirow}
+\usepackage{epstopdf}
+\usepackage{tabls}
+\usepackage{wrapfig}
+\usepackage{slashbox}
+\usepackage{subeqn}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{supertabular}
+\usepackage[onehalfspacing]{setspace} %used for footnote spacing
+\usepackage[sort,square,numbers]{natbib}
+%%\usepackage[sectionbib]{chapterbib}   %used for placing
+%%%bibliography after each chapter
+%%\usepackage{bibentry}
+%hyperref
+\usepackage[colorlinks=true,urlcolor=black,linkcolor=blue,citecolor=blue]{hyperref}
+
+
+\usepackage{tocloft,calc}
+\renewcommand{\cftlottitlefont}{\hspace*{\fill}\large}
+\renewcommand{\cftafterlottitle}{\hspace*{\fill}}
+\renewcommand{\cftloftitlefont}{\hspace*{\fill}\large}
+\renewcommand{\cftafterloftitle}{\hspace*{\fill}}
+\renewcommand{\cftchapaftersnum}{:\ }
+\renewcommand{\cftchappresnum}{\chaptername\space}
+\setlength{\cftchapnumwidth}{\widthof{\textbf{Appendix\ }}}
+\makeatletter
+\g@addto@macro\appendix{%
+  \addtocontents{toc}{%
+    \protect\renewcommand{\protect\cftchappresnum}{\appendixname\space}%
+  }%
+} \setlength{\cftchapnumwidth}{6em} %adds space between chapter/appendix and title in toc
+
+\newcommand{\tbsp}{\rule{0pt}{18pt}} %used to get a vertical distance after \hline
+\renewcommand{\baselinestretch}{2}
+\setlength{\textwidth}{6.4in}
+\setlength{\textheight}{9in}
+\setlength{\topmargin}{-.55in}
+%\setlength{\topmargin}{0in}    %use this setting if the printer makes the top margin 1/2 inch instead of 1 inch
+\setlength{\oddsidemargin}{.1in}   %sets left margin to 1 inch
+\setlength{\parindent}{.4in}
+\pagestyle{empty}
+
+\hyphenation{tem-po-ral-ly   pro-cesses ex-pe-ri-men-tal-ly
+fluc-tua-tions    si-mu-la-tions }
+
+
+%%% my packages:
+% Preamble
+\usepackage{textgreek}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{colortbl}
+\usepackage{longtable}
+\usepackage{threeparttable}
+\usepackage{threeparttablex}
+\usepackage{makecell}      % if you need it
+\usepackage{booktabs}      % <-- load LAST so its \addlinespace[<len>] wins
+%%%%
 \usepackage{graphicx} % Required for inserting images
 \graphicspath{{figures/}}
 
@@ -8,6 +81,8 @@
 
 \begin{document}
 \maketitle
+\include{01-introduction}
+\include{02-methods}
 \include{03-results}
 \section{Introduction}
 

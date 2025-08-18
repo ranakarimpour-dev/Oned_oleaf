@@ -1,0 +1,28 @@
+\chapter{Methods}
+
+\section{Data Collection}
+
+Data from this retrospective study were collected at the Seoul National University Bundang Hospital (SNUBH). [mass sex etc]. Motion capture data was collected using a Helen Hayes marker set and a 7-Vicon camera system (Oxford Metrics, Oxford, England) at a sampling rate of 120 Hz. Surface electromyography data was collected from sensors placed on the thighs from the medial hamstring, rectus femoris, and the calf muscles from the tibialis anterior and gastrocnemius (Motion Lab Systems Inc. Baton Rouge, LA). Ground reaction force data was collected using 2 AMTI force platforms (Advanced Medical Technology Incorporation, MA, USA). The participants walked along a 9-m runway, taking 9±4 strides. The participants had 3±1 complete steps kinetic data, i.e., one foot on one force platform. Data from complete steps were processed with inverse dynamics analysis in Visual3D software (C-Motion) to compute joint angular positions and resultant kinetics using six-degree-of-freedom segment models defined from the calibration trial data. 
+The entire data set for this investigation includes lower body kinematics of $30$ participants who had bilateral (BL) four-procedure SEMLS composed of Achilles tendon lengthening, distal hamstring lengthening, derotational femoral osteotomy, rectus femoris transfer (TDFR\_BL), unilateral four-procedure participants (TDFR\_UL) and 18 participants with bilateral three-procedure SEMLS (TDR\_BL). The number of participants with complete kinetic steps in the groups are  TDFR-BL (number of steps: $5 ± 1$), 17 TDFR-UL (number of steps: $2 ± 2$), and 8 TDR-BL (number of steps: $2 ± 1$).
+
+\section{Statistical Modeling and Assumption Diagnostics}
+
+\subsection{Linearity}
+
+The linearity assumption was evaluated for both OLS and GLS models. Scatter plots of fitted values versus residuals were examined to assess whether residuals were randomly distributed around zero without systematic patterns. In addition, partial residual plots were inspected to confirm that the relationship between predictors (particularly baseline values) and the outcome was approximately linear.
+
+\subsection{Homogeneity of Slopes} %(ANCOVA context)
+
+To assess the homogeneity of slopes assumption, an interaction term between baseline values and group assignment (Group × baseline) was added to the model. In the OLS framework, this tested whether the association between baseline and outcome varied across groups. The same check was conducted in the GLS framework, which accounted for heteroskedasticity through variance structures. Non-significant interactions were interpreted as evidence supporting the homogeneity of slopes assumption.
+
+\subsection{Normality of Residuals}
+
+For the OLS model, residual normality was assessed using both visual inspection (Q–Q plots, histograms of residuals) and statistical tests (Shapiro–Wilk). GLS residuals were evaluated in the same manner, noting that the GLS estimation is less sensitive to violations of normality due to its focus on variance structures rather than strict distributional assumptions.
+
+\subsection{Heteroskedasticity}
+
+In OLS models, heteroskedasticity (constant variance of residuals) was assessed through residual–fitted plots and formal tests such as Breusch–Pagan. When this assumption was violated, generalized least squares (GLS) was employed. In GLS, alternative variance structures (e.g., varIdent, varExp) were fitted to explicitly model heteroskedasticity across groups or in relation to fitted values. Model fit comparisons using information criteria (AIC) guided the choice of variance structure.
+
+\subsection{Model Fit and Selection}
+
+Model selection between OLS and GLS was based on both diagnostic results and fit indices (e.g., AIC). GLS was used when heteroskedasticity was detected and a variance structure improved model fit, while OLS was retained when assumptions were adequately met.
