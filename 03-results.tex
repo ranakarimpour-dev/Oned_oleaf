@@ -16,9 +16,9 @@ Adjusted generalized variance inflation factors ,$\text{GVIF}^{1/(2 \cdot \text{
 
 \section{Lower body Joints Work}
 
-\begin{sloppypar}
-Levene’s test for homogeneity of variance (centered on the median) indicated a violation of the assumption of equal variance, F(2, 49) = 3.51, p = 0.04. Given the presence of heteroskedasticity across groups, generalized least squares (GLS) modeling with group-specific variance structures was employed to account for this violation.
-\end{sloppypar}
+% \begin{sloppypar}
+Levene’s test for homogeneity of variance (centered on the median) indicated a violation of the assumption of equal variance, F(2, 49) = 3.51, p = 0.04. Given the presence of heteroskedasticity across groups, generalized least squares (GLS) modeling with group-specific variance structures was employed to account for this violation. Anova test of AIC showed an improvement with fitting GLS table as shown in table \ref{tab:model_comp_anova}. 
+% \end{sloppypar}
 
 \input{tables/anova_table gls_varIdent}
 
@@ -34,6 +34,9 @@ We compared alternative GLS variance structures (homogeneous, exponential, and g
 When controlling for the effect of baseline values, months passed since surgery, participant's mass, age, and sex there was a significant effect of surgery group. The normzalized sum of the mass and height of the lower body joint work of the reference TDFR-B group increased by 0.3 [dimensionless] after surgery. Other covariate's effects did not reach significance. 
 \input{tables/Work_LB_norm_coef3}
 
+Emmeans showed a significant The effect of SEMLS on each group's joint work was calcualted  
+
+\input{tables/prepost_emm_Work_LB_norm}
 
 \begin{figure}
 \begin{center}

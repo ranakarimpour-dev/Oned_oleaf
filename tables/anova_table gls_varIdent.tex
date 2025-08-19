@@ -1,20 +1,15 @@
 % latex table generated in R 4.5.1 by xtable 1.8-4 package
-% Tue Aug 19 10:57:40 2025
+% Tue Aug 19 11:15:04 2025
 \begin{table}[ht]
 \centering
-\begin{tabular}{rlllllllll}
+\begin{tabular}{rrrr}
   \hline
- &     call &     Model &       df &      AIC &      BIC &     logLik &     Test &    L.Ratio &    p-value \\ 
+ & AIC & logLik & $p$-value \\ 
   \hline
-X & Length:2           & Min.   :1.00   & Min.   : 9.0   & Min.   :-122.35   & Min.   :-100.88   & Min.   :48.85   &       :1   & Min.   :46.65   & Min.   :0   \\ 
-  X.1 & Class :character   & 1st Qu.:1.25   & 1st Qu.: 9.5   & 1st Qu.:-111.69   & 1st Qu.: -91.20   & 1st Qu.:54.68   & 1 vs 2:1   & 1st Qu.:46.65   & 1st Qu.:0   \\ 
-  X.2 & Mode  :character   & Median :1.50   & Median :10.0   & Median :-101.02   & Median : -81.51   & Median :60.51   &  & Median :46.65   & Median :0   \\ 
-  X.3 &  & Mean   :1.50   & Mean   :10.0   & Mean   :-101.02   & Mean   : -81.51   & Mean   :60.51   &  & Mean   :46.65   & Mean   :0   \\ 
-  X.4 &  & 3rd Qu.:1.75   & 3rd Qu.:10.5   & 3rd Qu.: -90.36   & 3rd Qu.: -71.82   & 3rd Qu.:66.34   &  & 3rd Qu.:46.65   & 3rd Qu.:0   \\ 
-  X.5 &  & Max.   :2.00   & Max.   :11.0   & Max.   : -79.70   & Max.   : -62.14   & Max.   :72.17   &  & Max.   :46.65   & Max.   :0   \\ 
-  X.6 &  &  &  &  &  &  &  & NA's   :1   & NA's   :1   \\ 
+OLS\_ident & -79.70 & 48.85 &  \\ 
+  GLS\_varIdent & -122.35 & 72.17 & $< 0.0001$ \\ 
    \hline
 \end{tabular}
-\caption{ANOVA Results} 
-\label{tab:anova}
+\caption{ANOVA results of comparison of goodness of fit of OLS model and GLS with group-specific variance} 
+\label{tab:model_comp_anova}
 \end{table}
